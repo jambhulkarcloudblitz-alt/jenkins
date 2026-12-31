@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage ('PULL') {
             steps {
-                echo 'pull success'
+                git branch: 'main', url: 'https://github.com/jambhulkarcloudblitz-alt/CDEC-studentapp.git'
             }
         }
         stage ('BUILD') {
